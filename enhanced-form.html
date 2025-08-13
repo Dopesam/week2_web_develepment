@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Space Exploration Survey</title>
+  <meta name="description" content="An enhanced HTML5 demonstration featuring a space-themed survey form with validation and multimedia.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Space Exploration Survey</h1>
+    <p>Help us understand public interest in space travel, astronomy, and interplanetary missions.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Popular Space Missions</h2>
+      <ul>
+        <li>Apollo 11 – First Moon Landing</li>
+        <li>Voyager 1 – Deep Space Probe</li>
+        <li>Curiosity – Mars Rover</li>
+        <li>James Webb – Infrared Space Telescope</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Mission Comparison</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Mission</th>
+            <th>Launch Year</th>
+            <th>Objective</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Apollo 11</td>
+            <td>1969</td>
+            <td>Land humans on the Moon</td>
+          </tr>
+          <tr>
+            <td>Voyager 1</td>
+            <td>1977</td>
+            <td>Explore outer planets and interstellar space</td>
+          </tr>
+          <tr>
+            <td>Curiosity</td>
+            <td>2011</td>
+            <td>Study Martian climate and geology</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Multimedia Gallery</h2>
+      <figure>
+        <img src="https://images.pexels.com/photos/73910/mars-mars-rover-space-travel-robot-73910.jpeg" alt="Mars Rover on rocky terrain" width="1000">
+        <figcaption>Curiosity Rover exploring Mars</figcaption>
+      </figure>
+
+      <video controls width="1000">
+        <source src="https://videos.pexels.com/video-files/8474608/8474608-hd_1920_1080_30fps.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+       <audio controls>
+    <source src="https://samplelib.com/lib/preview/mp3/sample-15s.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+    </section>
+
+    <section>
+      <h2>Survey Form</h2>
+      <form action="/submit" method="POST" autocomplete="on">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Jane Starwalker" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+
+        <label for="country">Country:</label>
+        <select id="country" name="country" required>
+          <option value="">--Select--</option>
+          <option value="Kenya">Kenya</option>
+          <option value="USA">USA</option>
+          <option value="Japan">Japan</option>
+        </select>
+
+        <label for="interest">Why are you interested in space?</label>
+        <textarea id="interest" name="interest" rows="4" placeholder="Share your thoughts..." required></textarea>
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" value="astro_user" readonly>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" minlength="8" pattern="(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}" required>
+
+        <label for="confirm">Confirm Password:</label>
+        <input type="password" id="confirm" name="confirm" minlength="8" required>
+
+        <label>
+          <input type="checkbox" name="terms" required>
+          I agree to the Terms of Service and Privacy Policy
+        </label>
+
+        <label>
+          <input type="checkbox" name="newsletter" checked>
+          Subscribe to our newsletter
+        </label>
+
+        <button type="submit">Submit Survey</button>
+        <button type="reset">Reset Form</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Space Research Initiative</p>
+  </footer>
+
+</body>
+</html>
